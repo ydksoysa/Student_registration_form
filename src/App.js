@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+/*import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -22,4 +22,19 @@ function App() {
   );
 }
 
-export default App;
+export default App;*/
+
+// client/src/App.js 
+import React from "react"; 
+import StudentRegistrationForm from "./StudentRegistrationForm"; 
+import './App.css'; 
+ 
+function App() { 
+  return ( 
+    <div className="App"> 
+      <StudentRegistrationForm /> 
+    </div> 
+  ); 
+} 
+ 
+export default App; 

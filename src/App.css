@@ -1,4 +1,4 @@
-.App {
+/*.App {
   text-align: center;
 }
 
@@ -36,3 +36,28 @@
     transform: rotate(360deg);
   }
 }
+
+*/
+/* client/src/App.css*/ 
+.form-container { 
+  max-width: 600px; 
+  margin: 30px auto; 
+  padding: 30px; 
+  background: #f7f7f7; 
+  border-radius: 10px; 
+} 
+ 
+input, select, textarea { 
+  display: block; 
+  margin-bottom: 15px; 
+  padding: 10px; 
+  width: 100%; 
+} 
+ 
+button { 
+  padding: 10px 20px; 
+  background: #28a745; 
+  color: white; 
+  border: none; 
+  border-radius: 5px; 
+} 
